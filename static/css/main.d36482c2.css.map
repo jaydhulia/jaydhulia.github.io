@@ -1,0 +1,1 @@
+{"version":3,"file":"static/css/main.d36482c2.css","mappings":"AAAA,SACI,aAAc,CACd,yBAA0B,CAC1B,yBACJ,CAEA,eACI,aACJ","sources":["App.css"],"sourcesContent":["#about a {\n    color: #64b5f6;\n    text-decoration: underline;\n    text-underline-offset: 3px;\n}\n\n#about a:hover {\n    color: #90caf9;\n}"],"names":[],"sourceRoot":""}
