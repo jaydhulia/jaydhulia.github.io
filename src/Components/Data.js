@@ -1,27 +1,74 @@
+import React from "react";
+import { List } from "semantic-ui-react";
+
+const CVE_2024_5023_URL = "https://github.com/Netflix/consoleme/security/advisories/GHSA-3783-62vc-jr7x";
+const CVE_2026_25534_URL = "https://github.com/advisories/ghsa-8r8j-gfhg-fw38"
+const IND379_VIDEO_URL = "https://www.youtube.com/watch?v=VZPGkBVRnzA";
+const IND379_COMIC_URL = "https://sharmaprateek.com/posts/the-control-plane-comic/";
+const NFX401_SLIDES_URL = "https://d1.awsstatic.com/onedam/marketing-channels/website/aws/en_US/events/approved/reinvent-2025/reinvent/2024/slides/nfx/NFX401_Practical-IAM-abstractions-Self-service-without-the-JSON.pdf";
+
+
 export const workExperienceData = [
   {
     company: "NETFLIX",
     title: "Senior Cloud Infrastructure Security Engineer",
     date_location: "Jun 2022 - Present | Los Gatos, California, USA \n",
     responsibilities: [
-      "Identified multiple critical P0 vulnerabilities that could have enabled full compromise of Netflix's AWS infrastructure, including CVE-2024-5023 and CVE-2026-25534",
-      "Earned the informal nickname “Good Find” for consistently uncovering high-impact security issues and contributing to internal Red Team efforts",
-      "Defined and drove the strategic vision for AWS developer workflows, balancing strong security guardrails with high developer velocity",
-      "Led development of internal infrastructure tooling, including an IaC solution and AWS management platforms (e.g., ConsoleMe, Weep), to support secure and scalable operations",
-      "Mentored engineers by leading vulnerability deep-dive sessions, improving organization-wide security awareness and skill development"
+      <>
+        Owned and scaled Netflix's core AWS identity and access platforms (<a href="https://github.com/Netflix/consoleme" target="_blank" rel="noreferrer">ConsoleMe</a>, <a href="https://github.com/Netflix/weep" target="_blank" rel="noreferrer">Weep</a>, and internal IaC workflows)—empowering 7,000+ engineers to self-serve permissions across 1,400+ accounts and 40,000+ roles with automated guardrails and scoped human/agentic credentials.
+      </>,
+      "Orchestrated cross-organizational deprecations of legacy IAM frameworks, partnering with engineering teams to deliver a 0-click, zero-downtime migration with a 100% completion rate",
+      <>
+        Discovered multiple critical (P0) vulnerabilities that could have enabled
+        full compromise of Netflix&apos;s AWS infrastructure (including{" "}
+        <a href={CVE_2024_5023_URL} target="_blank" rel="noreferrer">
+          CVE-2024-5023
+        </a>{" "}
+        and <a href={CVE_2026_25534_URL} target="_blank" rel="noreferrer">CVE-2026-25534</a>), earning the informal nickname &ldquo;Good Find&rdquo;
+        through internal Red Team and offensive security work
+      </>,
+      "Mentored interns, junior engineers, and peers through 1:1 technical guidance and organization-wide vulnerability walkthroughs—accelerating engineer onboarding while raising cloud security posture and secure-by-default engineering practices",
+      <>
+        Presented multiple technical sessions at AWS re:Invent:
+        <List.List>
+          <List.Item>
+            [2026] Architected and presented Netflix&apos;s
+            self-service IAM control plane—scaling least-privilege access, automated
+            Access Analyzer approvals, unified visibility, and scoped human/agentic
+            credentials:{" "}
+            <a href={IND379_VIDEO_URL} target="_blank" rel="noreferrer">
+              IND379 — Scaling Multi-Account IAM at Netflix: Access, Visibility and
+              Credentials
+            </a>{" "}
+            (
+            <a href={IND379_COMIC_URL} target="_blank" rel="noreferrer">
+              interactive companion comic
+            </a>
+            )
+          </List.Item>
+          <List.Item>
+            [2024] Led an interactive chalk talk on practical AWS
+            IAM abstractions, tag protection, and automated policy generation
+            patterns used at Netflix:{" "}
+            <a href={NFX401_SLIDES_URL} target="_blank" rel="noreferrer">
+              NFX401 — Practical IAM abstractions: Self-service without the JSON
+            </a>
+          </List.Item>
+        </List.List>
+      </>,
     ],
-    "link": "https://github.com/Netflix/consoleme/security/advisories/GHSA-3783-62vc-jr7x"
   },
   {
     company: "NETFLIX",
     title: "Cloud Infrastructure Security Engineer Intern",
     date_location: "Sept 2021 - Dec 2021 | Remote\n",
     responsibilities: [
-      "Developed a CLI tool for multi-account AWS management framework using Go",
+      <>
+        Developed a <a href="https://github.com/Netflix/weep" target="_blank" rel="noreferrer"> CLI tool </a> for multi-account AWS management framework using Go
+      </>,
       "Performed user research and gap analysis to determine current pain points when using the CLI tool, thereafter developed features and improved UX based on the results",
       "Migrated users from legacy tool to new CLI tool with no user interaction while maintaining full backwards compatibility",
-    ],
-    link: "https://github.com/Netflix/weep",
+    ]
   },
   {
     company: "WISH",

@@ -84,6 +84,8 @@ class Header extends Component {
                     2000,
                     "Security Engineer",
                     2000,
+                    "Speaker",
+                    2000,
                     "OSS Contributor",
                     2000,
                   ]}
